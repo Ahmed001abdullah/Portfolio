@@ -1,309 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Abdullah Portfolio</title>
-
-    
-    
-    <!--email link-->
-    <link rel="preload" href="https://formspree.io/static/img/loading.svg?t=1703949270" as="image" />
-
-
-    <!-- swiper css -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
-
-    <!-- box icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-    <!-- custom css -->
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080c18" />
+  <meta name="description" content="Ahmed Abdullah — technical project management, digital delivery and software engineering. Explore selected projects, experience and skills." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ahmed Abdullah | Tech & Delivery" />
+  <meta property="og:description" content="Technical project delivery, account management, and software engineering." />
+  <title>Home | Ahmed Abdullah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
 </head>
-
 <body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <header class="nav-wrap" id="siteHeader">
+    <nav class="nav glass" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Ahmed Abdullah home">Ahmed Abdullah</a>
+      <div class="nav-links" id="navLinks"><a href="index.html" class="active" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a></div>
+      <div class="nav-actions"><button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Change color theme">◐</button><a class="nav-cta" href="#contact">Contact <span>↗</span></a><button class="mobile-toggle" id="menuToggle" aria-controls="navLinks" aria-label="Open menu" aria-expanded="false">☰</button></div>
+    </nav>
+  </header>
+  <a class="skip-link" href="#main">Skip to content</a><main id="main"><section id="home" class="hero section-shell">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="hero-halo halo-one" aria-hidden="true"></div><div class="hero-halo halo-two" aria-hidden="true"></div>
+      <div class="hero-copy">
 
-    <!-- header design -->
-    <header class="header">
-        <a href="#" class="logo">Portfolio.</a>
-
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#contact">Contact</a>
-        </nav>
-
-        <div class="bx bx-moon" id="darkMode-icon"></div>
-
-        <div class="bx bx-menu" id="menu-icon"></div>
-    </header>
-
-    <!-- home section design -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello, I am</h3>
-            <h1>Ahmed Abdullah</h1>
-            <p>
-                Your guide through the boundless possibilities of technology. Imagine a world where ideas don't just come to life, but they thrive. That's the world I'm building, one line of code at a time. Buckle up, because your journey into innovation starts here!"</p>
-
-            <div class="social-media">
-                <a href="https://www.facebook.com/profile.php?id=100010201902060&mibextid=LQQJ4d"><i class='bx bxl-facebook'></i></a>
-                <a href="https://twitter.com/ahmedab7694294"><i class='bx bxl-twitter'></i></a>
-                <a href="https://www.instagram.com/ahmed_abdullah001/?igsh=M2szcGpkcGQ1dXdh&utm_source=qr"><i class='bx bxl-instagram-alt'></i></a>
-                <a href="https://www.linkedin.com/in/ahmed-abdullah-40b734283"><i class='bx bxl-linkedin'></i></a>
-            </div>
-
-            <!-- Example existing button -->
-            <button id="download-cv" class="btn">Download CV</button>
-
-        </div>
-
-        <div class="profession-container">
-            <div class="profession-box">
-                <div class="profession" style="--i:0;">
-                    <i class='bx bx-code-alt'></i>
-                    <h3>Web Developer</h3>
-                </div>
-                <div class="profession" style="--i:1;">
-                    <i class='bx bx-paint'></i>
-                    <h3>Logo Designer</h3>
-                </div>
-                <div class="profession" style="--i:2;">
-                    <i class='bx bx-palette'></i>
-                    <h3>Web Designer</h3>
-                </div>
-                <div class="profession" style="--i:3;">
-                    <i class='bx bxs-pencil'></i>
-                    <h3>Consultant</h3>
-                </div>
-
-                <div class="circle"></div>
-            </div>
-
-            <div class="overlay"></div>
-        </div>
-
-        <div class="home-img">
-            <!-- <img src="imgs/profile.jpg" alt="">               add picture here      --> 
-        </div>
+        <p class="hero-overline">Karachi, Pakistan</p>
+        <h1>Ahmed<br /><span class="gradient-text">Abdullah.</span></h1>
+        <p class="hero-desc">I work in <strong>technical project delivery and account management</strong>, with a background in software engineering. I coordinate requirements, client communication, and the teams building websites and digital products.</p>
+        <div class="hero-buttons"><a href="projects.html" class="button button-primary magnetic">View projects <span>↗</span></a><a href="https://www.linkedin.com/in/ahmedabdullah-pm/" target="_blank" rel="noopener noreferrer" class="button button-ghost">LinkedIn <span>↗</span></a></div>
+        <div class="hero-social"><a href="about.html">About me &rarr;</a><a href="https://github.com/Ahmed001abdullah" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true"><div class="orb-scene" id="orbScene"><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div><div class="orb-ring ring-three"></div><div class="orb-core"><div class="orb-shine"></div><div class="orb-grid"></div></div><div class="orb-center">A</div></div></div>
     </section>
-
-    <!-- about section design -->
-    <section class="about" id="about">
-        <div class="about-img">
-            <img src="imgs/Profile 2.jpg" alt="">
-        </div>
-
-        <div class="about-content">
-            <h2 class="heading">About <span>Me</span></h2>
-            <p>
-                Hey there! I'm Ahmed Abdullah, a passionate tech explorer armed with a degree in Information Technology from Middlesex University, where I proudly earned a First Class Honours Degree. 🎓 My journey has been a fusion of creativity and precision, with a focus on data analysis, web development, and consulting. 💻✨</p>
-
-<p>Through numerous projects, I've cultivated a knack for turning complex challenges into elegant solutions. Whether it's decoding data intricacies or crafting user-friendly web experiences, I thrive on pushing the boundaries of what technology can achieve. 🌐</p>
-
-<p>Beyond the academic realm, I've honed my skills in real-world scenarios, contributing as a Junior Software Engineer in dynamic environments. 🛠️ My approach? A blend of innovation, dedication, and a touch of coding magic.</p>
-
-<p>So, if you're ready to embark on a digital adventure or collaborate on the next big thing, let's connect! 🚀✨"</p>
-            <!-- <a href="#" class="btn">Read More</a> -->
-        </div>
-    </section>
-
-    <!-- services section design -->
-    <section class="services" id="services">
-        <h2 class="heading">My <span>Services</span></h2>
-
-        <div class="services-container">
-            <div class="services-box">
-                <i class='bx bx-code-alt'></i>
-                <h3>Web Development</h3>
-                <p>Elevate your online presence with dynamic web solutions. Crafting responsive websites and robust applications for a seamless digital experience.</p>
-                <!-- <a href="#" class="btn">Read More</a> -->
-            </div>
-            <div class="services-box">
-                <i class='bx bxs-paint'></i>
-                <h3>Web Design</h3>
-                <p>Immerse your audience in stunning, user-friendly designs. Web interfaces that captivate and engage, reflecting your unique brand identity.</p>
-                <!-- <a href="#" class="btn">Read More</a> -->
-            </div>
-            <div class="services-box">
-                <i class='bx bx-palette'></i>
-                <h3>Logo & Graphic Design</h3>
-                <p>Make a mark with distinctive logos and compelling graphics. Visual identities that resonate, leaving a memorable impression on your audience.</p>
-                <!-- <a href="#" class="btn">Read More</a> -->
-            </div>
-            <div class="services-box">
-                <i class='bx bxl-figma  '></i>
-                <h3>Figma Creation & Collaboration</h3>
-                <p>Collaborate seamlessly with Figma for design creation. Your ideas brought to life through a platform focused on effective collaboration and prototyping.</p>
-                <!-- <a href="#" class="btn">Read More</a> -->
-            </div>
-            <div class="services-box">
-                <i class='bx bx-palette'></i>
-                <h3>Problem Solving through Code</h3>
-                <p>Encounter challenges; let's find solutions. Analyzing issues in your digital landscape and implementing efficient, code-based solutions for business advancement.</p>
-                <!-- <a href="#" class="btn">Read More</a> -->
-            </div>
-            <div class="services-box">
-                <i class='bx bx-support'></i>
-                <h3>Remote Support & Maintenance</h3>
-                <p>Ensure digital health with dedicated remote support. Wherever you are, comprehensive services keep your websites and applications running smoothly.</p>
-                <!-- <a href="#" class="btn">Read More</a> -->
-            </div>
-        </div>
-    </section>
-
-    <!-- portfolio section design -->
-    <section class="portfolio" id="portfolio">
-        <h2 class="heading">Latest <span>Project</span></h2>
-
-        <div class="portfolio-container">
-            <div class="portfolio-box">
-                <img src="imgs\ss to do list.png" alt="">
-
-                <div class="portfolio-layer">
-                    <h4>TO Do List App</h4>
-                    <p>Keep track of a list of things to do.</p>
-                    <a href="https://ahmed001abdullah.github.io/To-Do-webapp/"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="imgs\ss Weather app.png" alt="">
-
-                <div class="portfolio-layer">
-                    <h4>Weather App</h4>
-                    <p>Get real-time weather information for a city.</p>
-                    <a href="https://ahmed001abdullah.github.io/Weather-page/"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="imgs\Movie ss.png" alt="">
-
-                <div class="portfolio-layer">
-                    <h4>Movie App</h4>
-                    <p>Browse Movie and Get their Description of the movie.</p>
-                    <a href="https://ahmed001abdullah.github.io/Movie-app/"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-             <div class="portfolio-box">
-                <img src="imgs/Final year project.jpeg" alt="">
-
-                <div class="portfolio-layer">
-                    <h4>Final Year Project</h4>
-                    <p>Developed a Human Following Car in my Final Year project of my studies.
-                        This car is programmed on Arduino. 
-                    </p>
-                    <!-- <a href="#"><i class='bx bx-link-external'></i></a> -->
-                </div>
-            </div>
-            <!--<div class="portfolio-box">
-                <img src="imgs/profile.jpg" alt="">
-
-                <div class="portfolio-layer">
-                    <h4>Web Design</h4>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, ipsam est.</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="imgs/profile.jpg" alt="">
-
-                <div class="portfolio-layer">
-                    <h4>Web Design</h4>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, ipsam est.</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div> -->
-        </div>
-    </section>
-
-    <!-- testimonial design -->
-    <!-- <div class="testimonial-container">
-        <h2 class="heading">Valuable <span>Testimonial</span></h2>
-
-        <div class="testimonial-wrapper">
-            <div class="testimonial-box mySwiper">
-                <div class="testimonial-content swiper-wrapper">
-                    <div class="testimonial-slide swiper-slide">
-                        <img src="imgs/profile.jpg" alt="">
-                        <h3>Jackson Levi</h3>
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem dignissimos aliquid
-                            iure delectus corrupti impedit, beatae aperiam ad iusto nostrum possimus cum pariatur harum
-                            assumenda suscipit a, qui, tempora maxime nulla facere quo ipsum tempore. Atque libero
-                            provident ad aut officia pariatur voluptate quaerat delectus nesciunt, sequi eligendi
-                            aperiam fugit unde nihil, iste similique illum. Dignissimos enim officia consequuntur
-                            dolores.</p>
-                    </div>
-                    <div class="testimonial-slide swiper-slide">
-                        <img src="imgs/profile.jpg" alt="">
-                        <h3>Flora Ocean</h3>
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem dignissimos aliquid
-                            iure delectus corrupti impedit, beatae aperiam ad iusto nostrum possimus cum pariatur harum
-                            assumenda suscipit a, qui, tempora maxime nulla facere quo ipsum tempore. Atque libero
-                            provident ad aut officia pariatur voluptate quaerat delectus nesciunt, sequi eligendi
-                            aperiam fugit unde nihil, iste similique illum. Dignissimos enim officia consequuntur
-                            dolores.</p>
-                    </div>
-                    <div class="testimonial-slide swiper-slide">
-                        <img src="imgs/profile.jpg" alt="">
-                        <h3>Julian Grayson</h3>
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem dignissimos aliquid
-                            iure delectus corrupti impedit, beatae aperiam ad iusto nostrum possimus cum pariatur harum
-                            assumenda suscipit a, qui, tempora maxime nulla facere quo ipsum tempore. Atque libero
-                            provident ad aut officia pariatur voluptate quaerat delectus nesciunt, sequi eligendi
-                            aperiam fugit unde nihil, iste similique illum. Dignissimos enim officia consequuntur
-                            dolores.</p>
-                    </div>
-                </div>
-
-                <div class="swiper-button-next"></div>
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-pagination"></div>
-            </div>
-        </div>
-    </div> -->
-
-    
-    <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me!</span></h2>
-    
-        <form action="https://formspree.io/f/xleqevdz" method="POST">
-            <div class="input-box">
-                <input type="text" name="name" placeholder="Full Name" required>
-                <input type="email" name="email" placeholder="Email Address" required>
-            </div>
-            <div class="input-box">
-                <input type="tel" name="phone" placeholder="Mobile Number">
-                <input type="text" name="subject" placeholder="Email Subject">
-            </div>
-            <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
-            <button type="submit" class="btn">Send Message</button>
-        </form>
-    </section>
-    
-    <!-- footer design -->
-    <footer class="footer">
-        <div class="footer-text">
-            <p>Copyright &copy; 2023 | All Rights Reserved.</p>
-        </div>
-
-        <div class="footer-iconTop">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
-        </div>
-    </footer>
-
-
-    <!-- scroll reveal -->
-    <script src="https://unpkg.com/scrollreveal"></script>
-
-    <!-- swiper js -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
-
-    <!-- custom js -->
-    <script src="js/script.js"></script>
+<section class="about-section page-section section-shell" id="about"><div class="about-grid"><div class="about-photo-wrap reveal"><div class="photo-frame"><img src="imgs/Profile 2.jpg" alt="Ahmed Abdullah" loading="lazy" /><span class="photo-corner corner-tl"></span><span class="photo-corner corner-br"></span></div></div><div class="about-content reveal"><h2 class="section-heading">About me</h2><p class="lead">I bring a software engineering background to the day-to-day work of managing client accounts and delivering digital projects.</p><p>I'm based in Karachi and hold a BSc in Information Technology from Middlesex University Dubai, graduating with First Class Honours. My earlier software engineering diploma at Aptech and my work with web and enterprise applications gave me the technical grounding I now bring to project coordination.</p><p>My career has moved from website contributions and application support into account management and project delivery. That experience helps me understand both the client asking for a change and the team responsible for implementing it.</p><p>Today, my work includes clarifying requirements, tracking milestones, coordinating developers, designers, and QA, and keeping client feedback organised through to handover. I focus on making the next step clear: what needs to be done, who needs to be involved, and what needs review.</p><a class="button button-ghost" href="about.html">More about me &rarr;</a></div></div></section>
+<section class="experience-section page-section section-shell" id="experience"><div class="section-top reveal"><h2 class="section-heading">Experience</h2><p>My current role first, followed by earlier experience in project coordination, software engineering, and website contributions.</p></div><ol class="timeline" aria-label="Career timeline, latest to earliest"><li class="timeline-item reveal"><div class="timeline-date">2025 — PRESENT</div><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-card"><div class="job-top"><div><h3>Account Manager</h3><h4>Majestic Blink Pvt Ltd</h4></div></div><p>Manage client communication alongside digital project delivery, coordinating requirements and timelines across design, development, and QA. The role builds on my earlier engineering and project coordination experience.</p><ul class="role-details"><li>Clarify client requirements and communicate them to the relevant teams.</li><li>Coordinate delivery timelines, progress updates, and client feedback.</li><li>Keep design, development, and QA work connected through the delivery process.</li></ul><div class="pills"><span>DELIVERY</span><span>STAKEHOLDERS</span><span>ACCOUNT MANAGEMENT</span></div></div></li><li class="timeline-item reveal"><div class="timeline-date">2024 — 2025</div><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-card"><div class="job-top"><div><h3>Account Manager / Project Manager Trainee</h3><h4>Sleekhive Technologies Pvt Ltd</h4></div></div><p>Moved into client accounts and project coordination, supporting website delivery from requirements through to handover. The role combined client communication with the practical work of keeping development tasks and milestones organised.</p><ul class="role-details"><li>Tracked milestones and coordinated client requirements with the delivery team.</li><li>Supported change requests, feedback, and project handovers.</li><li>Worked across client communication and internal team coordination.</li></ul><div class="pills"><span>PROJECT COORDINATION</span><span>WEB DELIVERY</span><span>CLIENT SUCCESS</span></div></div></li><li class="timeline-item reveal"><div class="timeline-date">2023</div><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-card"><div class="job-top"><div><h3>Junior Software Engineer</h3><h4>Millennium Systems & Consultant Pvt Ltd</h4></div></div><p>Worked on enterprise software and application support using C#, ASP.NET, and SQL Server. This brought my career into a more technical environment, with a focus on application operations and internal tooling.</p><ul class="role-details"><li>Contributed to software work across application code and database systems.</li><li>Supported applications and practical troubleshooting in an enterprise setting.</li></ul><div class="pills"><span>C# / ASP.NET</span><span>SQL SERVER</span><span>SUPPORT</span></div></div></li><li class="timeline-item reveal"><div class="timeline-date">2020 — 2023</div><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-card"><div class="job-top"><div><h3>Web & Digital Contributor</h3><h4>Macrocosm Trade LLP</h4></div></div><p>Contributed to the company's digital presence through website improvements and customer-facing online content. This role marks the start of my work with websites in a business setting.</p><ul class="role-details"><li>Supported website updates and improvements to the online experience.</li><li>Contributed to content and digital presentation for customers.</li></ul><div class="pills"><span>WEB</span><span>CONTENT</span><span>DIGITAL</span></div></div></li></ol></section>
+<section class="projects-section page-section section-shell" id="projects"><div class="section-top reveal"><h2 class="section-heading">Projects</h2><p>Four projects from my development journey: an Arduino prototype exploring sensing and movement, and web applications focused on tasks, weather, and movie browsing.</p></div><div class="project-controls reveal" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="web" aria-pressed="false">Web apps</button><button class="filter" data-filter="hardware" aria-pressed="false">Hardware</button></div><div class="projects-grid"><article class="project-card project-featured reveal" data-category="hardware"><div class="project-image"><img src="imgs/Final year project.jpeg" alt="Arduino human-following car final year project" loading="lazy" /></div><div class="project-body"><h3>Human Following Car</h3><p>My final-year university project: a four-wheel Arduino prototype designed to follow a person using proximity sensing and obstacle-aware behaviour. It brings sensor input and physical movement together in a working hardware concept.</p><p class="project-focus"><strong>Project focus:</strong> Arduino programming, sensor-based decisions, and the relationship between software instructions and real-world movement.</p><div class="project-footer"><div class="pills"><span>ARDUINO</span><span>SENSORS</span><span>C++</span></div></div></div></article><article class="project-card reveal" data-category="web"><a href="https://ahmed001abdullah.github.io/To-Do-webapp/" target="_blank" rel="noopener noreferrer" class="project-image project-link" aria-label="Open To-Do web app"><img src="imgs/ss to do list.png" alt="To-Do application screenshot" loading="lazy"/><span class="visit-circle">↗</span></a><div class="project-body"><h3>To-Do App</h3><p>A web application for keeping everyday tasks in one place. The interface centres on the task list, keeping the main activity easy to find and the layout straightforward to use.</p><p class="project-focus"><strong>Project focus:</strong> JavaScript interactions and a clear frontend for task tracking.</p><div class="project-footer"><div class="pills"><span>FRONTEND</span><span>JAVASCRIPT</span></div><a href="https://ahmed001abdullah.github.io/To-Do-webapp/" target="_blank" rel="noopener noreferrer" aria-label="Open To-Do app">↗</a></div></div></article><article class="project-card reveal" data-category="web"><a href="https://ahmed001abdullah.github.io/Weather-page/" target="_blank" rel="noopener noreferrer" class="project-image project-link" aria-label="Open weather app"><img src="imgs/ss Weather app.png" alt="Weather application screenshot" loading="lazy"/><span class="visit-circle">↗</span></a><div class="project-body"><h3>Weather Explorer</h3><p>A city-based weather application that presents weather information in a lightweight interface. It connects a search action with an information view, giving the user a direct way to explore conditions for a location.</p><p class="project-focus"><strong>Project focus:</strong> Working with weather data through an API and presenting it in an understandable frontend.</p><div class="project-footer"><div class="pills"><span>API</span><span>FRONTEND</span></div><a href="https://ahmed001abdullah.github.io/Weather-page/" target="_blank" rel="noopener noreferrer" aria-label="Open weather app">↗</a></div></div></article><article class="project-card reveal" data-category="web"><a href="https://ahmed001abdullah.github.io/Movie-app/" target="_blank" rel="noopener noreferrer" class="project-image project-link" aria-label="Open movie app"><img src="imgs/Movie ss.png" alt="Movie browser application screenshot" loading="lazy"/><span class="visit-circle">↗</span></a><div class="project-body"><h3>Movie Discovery</h3><p>A movie-browsing web application that brings movie information and descriptions into a single interface. It explores how content can be organised to help someone browse and decide what to read next.</p><p class="project-focus"><strong>Project focus:</strong> JavaScript, interface layout, and readable presentation of movie content.</p><div class="project-footer"><div class="pills"><span>UI</span><span>JAVASCRIPT</span></div><a href="https://ahmed001abdullah.github.io/Movie-app/" target="_blank" rel="noopener noreferrer" aria-label="Open movie app">↗</a></div></div></article></div><div class="project-more reveal"><a href="projects.html">Explore the projects page &rarr;</a><br /><br />More work and experiments on <a href="https://github.com/Ahmed001abdullah" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></section>
+<section class="expertise-section page-section section-shell" id="expertise"><div class="section-top reveal"><h2 class="section-heading">Skills &amp; tools</h2></div><div class="expertise-grid"><article class="expertise-card reveal"><h3>Project & Delivery</h3><p>Requirements gathering, milestone tracking, scope coordination, and QA handoffs across the software delivery lifecycle. Familiar with Agile and hybrid workflows, with a practical focus on the tasks and dependencies involved in website delivery.</p></article><article class="expertise-card reveal"><h3>People & Process</h3><p>Client communication, account management, progress reporting, and coordination across developers, designers, and QA. My account roles centre on keeping requirements and feedback clear for both clients and delivery teams.</p></article><article class="expertise-card reveal"><h3>Software engineering</h3><p>HTML, CSS, and JavaScript for web interfaces; C#, ASP.NET, and SQL Server from enterprise software work. My broader toolkit includes WordPress, Shopify, and practical application troubleshooting.</p></article><article class="expertise-card reveal"><h3>Workflow & Design</h3><p>Basecamp for project coordination, Streak CRM for account workflows, and Google Workspace for shared documentation. Figma and Git/GitHub support collaboration around design and development.</p></article></div></section>
+<section class="education-section page-section section-shell" id="education"><h2 class="section-heading">Education</h2><div class="education-list reveal"><article><div><h3>BSc Information Technology</h3><p>Middlesex University Dubai &middot; First Class Honours</p></div><span>2023</span></article><article><div><h3>Diploma in Software Engineering</h3><p>Aptech Pakistan</p></div></article></div></section>
+<section class="contact-section page-section section-shell" id="contact"><div class="contact-panel reveal"><div class="contact-orb" aria-hidden="true"></div><div class="contact-content"><h2>Contact</h2><p>Get in touch about technical project coordination, account management, or digital delivery opportunities. For a project enquiry, share what you are building, the support you need, and your expected timeline. You can reach me on LinkedIn or WhatsApp.</p><div class="contact-buttons"><a class="button button-outline-light whatsapp-link" href="https://wa.me/923102882233" target="_blank" rel="noopener noreferrer" aria-label="Message Ahmed Abdullah on WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.4 7.8L3 21l1.6-4.7A9 9 0 1 1 21 11.5Z"/><path d="M8 7c-1 2 1 6 5 8 1 .5 3-1 3-2l-3-1-1 1-2-2 1-1-1-3Z"/></svg>WhatsApp</a><a class="button button-light" href="https://www.linkedin.com/in/ahmedabdullah-pm/" target="_blank" rel="noopener noreferrer">Message on LinkedIn ↗</a><a class="button button-outline-light" href="https://github.com/Ahmed001abdullah" target="_blank" rel="noopener noreferrer">Browse GitHub ↗</a></div></div></div></section></main>
+  <footer class="footer section-shell"><a class="footer-brand" href="index.html">Ahmed Abdullah</a><div><a href="https://www.linkedin.com/in/ahmedabdullah-pm/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://github.com/Ahmed001abdullah" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="index.html" class="active" aria-current="page">HOME</a></div><small>© <span id="year">2026</span> Ahmed Abdullah</small></footer>
 </body>
-
 </html>
