@@ -13,6 +13,18 @@
 - Admin login screen renders with the existing visual layout.
 - Public and admin JavaScript files load without the static browser flagging a script-load failure.
 - Live static contact form renders on Hostinger, while form submission and CMS APIs currently return HTTP 500 until `config/config.local.php`, the MySQL database, and schema import are configured.
+
+## Live Hostinger verification
+
+- Database created: `u128864325_portfolio`
+- Database user created and assigned.
+- Schema and seed SQL imported successfully through the one-time bootstrap.
+- Live public `/api/collection.php?table=projects` returned four projects.
+- Live CMS administrator login passed.
+- Live CMS logout passed.
+- Live contact enquiry submission passed and persisted in MySQL.
+- Live public home page loaded four database-backed projects.
+- Live admin page loaded without a browser JavaScript page error after cache busting.
 - Repository contains no remaining "design preview" or "backend not connected" messaging in public-facing HTML/JavaScript.
 - Repository branch is `feature/database-cms`.
 
