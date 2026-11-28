@@ -44,7 +44,8 @@
     }
   }
 
-  document.querySelector('#previewLogin').addEventListener('submit', async event => {
+  const loginForm = document.querySelector('#previewLogin');
+  loginForm?.addEventListener('submit', async event => {
     event.preventDefault();
     const button = event.currentTarget.querySelector('button');
     button.disabled = true;
@@ -67,7 +68,7 @@
     }
   });
 
-  document.querySelector('#signOut').addEventListener('click', async () => {
+  document.querySelector('#signOut')?.addEventListener('click', async () => {
     try { await api('api/auth.php?action=logout', { method: 'POST' }); } catch (_) {}
     csrfToken = '';
     showLogin();
