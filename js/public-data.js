@@ -8,6 +8,10 @@
     return response.json();
   }
 
+  function revealRenderedContent(root) {
+    root.querySelectorAll('.reveal').forEach(element => element.classList.add('visible'));
+  }
+
   function applySections(sections) {
     if (sections.home) {
       const location = document.querySelector('.hero-overline');
@@ -46,6 +50,7 @@
         const linkedImage = project.url ? `<a href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer" class="project-image project-link" aria-label="Open ${escapeHtml(project.title)}">${image}<span class="visit-circle">↗</span></a>` : `<div class="project-image">${image}</div>`;
         return `<article class="project-card ${index === 0 ? 'project-featured' : ''} reveal" data-category="${escapeHtml(project.category)}">${linkedImage}<div class="project-body"><h3>${escapeHtml(project.title)}</h3><p>${escapeHtml(project.summary)}</p>${project.project_focus ? `<p class="project-focus"><strong>Project focus:</strong> ${escapeHtml(project.project_focus)}</p>` : ''}<div class="project-footer"><div class="pills">${tags.map(tag => `<span>${escapeHtml(tag)}</span>`).join('')}</div>${project.url ? `<a href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHtml(project.title)}">↗</a>` : ''}</div></div></article>`;
       }).join('');
+      revealRenderedContent(grid);
     });
   }
 
@@ -57,12 +62,14 @@
       const tags = Array.isArray(item.tags_json) ? item.tags_json : [];
       return `<li class="timeline-item reveal"><div class="timeline-date">${escapeHtml(item.date_range)}</div><div class="timeline-dot" aria-hidden="true"></div><div class="timeline-card"><div class="job-top"><div><h3>${escapeHtml(item.title)}</h3><h4>${escapeHtml(item.organization)}</h4></div></div><p>${escapeHtml(item.summary)}</p>${details.length ? `<ul class="role-details">${details.map(detail => `<li>${escapeHtml(detail)}</li>`).join('')}</ul>` : ''}<div class="pills">${tags.map(tag => `<span>${escapeHtml(tag)}</span>`).join('')}</div></div></li>`;
     }).join('');
+    revealRenderedContent(timeline);
   }
 
   function renderSkills(items) {
     const grid = document.querySelector('.expertise-grid');
     if (!grid) return;
     grid.innerHTML = items.map(item => `<article class="expertise-card reveal"><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.description)}</p></article>`).join('');
+    revealRenderedContent(grid);
   }
 
   function renderEducation(items) {
