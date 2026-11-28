@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#090d19" />
-  <meta name="description" content="Content workspace design preview for Ahmed Abdullah's portfolio." />
+  <meta name="description" content="Secure content workspace for Ahmed Abdullah's portfolio." />
   <title>Content Studio | Ahmed Abdullah</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,10 +40,10 @@
           <input id="loginEmail" name="email" type="email" autocomplete="username" placeholder="you@example.com" />
           <label for="loginPassword">Password</label>
           <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" />
-          <button class="primary-button login-button" type="submit">Enter design preview <span aria-hidden="true">→</span></button>
-          <p class="demo-note"><span class="status-dot"></span> Design preview only. Credentials are not checked or stored.</p>
+          <button class="primary-button login-button" type="submit">Sign in <span aria-hidden="true">→</span></button>
+          <p class="demo-note"><span class="status-dot"></span> Secure authenticated workspace.</p>
         </form>
-        <footer class="login-footer"><span>CONTENT STUDIO <span class="footer-separator">/</span> 2026</span><span>BACKEND NOT CONNECTED</span></footer>
+        <footer class="login-footer"><span>CONTENT STUDIO <span class="footer-separator">/</span> 2026</span><span>DATABASE CMS</span></footer>
       </div>
     </section>
 
@@ -52,11 +52,10 @@
         <a class="sidebar-brand" href="index.html"><span class="brand-mark">AA</span><span>Content Studio<small>PORTFOLIO ADMIN</small></span></a>
         <div class="sidebar-label">WORKSPACE</div>
         <nav class="side-nav" id="sideNav" aria-label="Content sections"></nav>
-        <div class="sidebar-bottom"><span class="account-avatar">AA</span><span class="account-copy">Ahmed Abdullah<small>Owner preview</small></span><button class="icon-button" id="signOut" type="button" aria-label="Return to preview sign in" title="Return to sign in">↪</button></div>
+        <div class="sidebar-bottom"><span class="account-avatar">AA</span><span class="account-copy">Authenticated user<small>Administrator</small></span><button class="icon-button" id="signOut" type="button" aria-label="Sign out" title="Sign out">↪</button></div>
       </aside>
       <div class="workspace-main">
-        <header class="workspace-topbar"><div class="breadcrumb"><span>Content Studio</span><span aria-hidden="true">/</span><strong id="breadcrumbCurrent">Overview</strong></div><div class="topbar-actions"><span class="connection-pill"><i></i> Backend not connected</span><a class="site-link" href="index.html" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a></div></header>
-        <div class="preview-banner"><span class="banner-symbol" aria-hidden="true">i</span><p><strong>Design preview</strong><span> Edits stay in this browser tab and are not published to your website.</span></p><button id="dismissBanner" type="button" aria-label="Dismiss preview notice">×</button></div>
+        <header class="workspace-topbar"><div class="breadcrumb"><span>Content Studio</span><span aria-hidden="true">/</span><strong id="breadcrumbCurrent">Overview</strong></div><div class="topbar-actions"><span class="connection-pill"><i></i> Database connected</span><a class="site-link" href="index.html" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a></div></header>
         <main class="content-area" id="workspaceContent" tabindex="-1"></main>
       </div>
     </section>

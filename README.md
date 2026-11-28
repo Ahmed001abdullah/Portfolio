@@ -1,14 +1,40 @@
 # Ahmed Abdullah — Interactive Portfolio
 
-A responsive, static three-page portfolio (Home, Projects, and About) with a glassmorphism navigation bar, animated CSS 3D orb, reactive canvas particle field, three color themes, scroll-reveal effects, experience cards with subtle pointer tilt, and filterable projects. The repository also includes an admin design preview at `admin.html`.
+A responsive three-page portfolio (Home, Projects, and About) with a glassmorphism navigation bar, animated CSS 3D orb, reactive canvas particle field, three color themes, scroll-reveal effects, experience cards with subtle pointer tilt, filterable projects, and a PHP/MySQL CMS at `admin.html`.
 
 ## Run locally
+The public pages can be opened directly for static fallback content. The CMS requires PHP and MySQL. Run a PHP server with MySQL:
 
-Open `index.html` in a browser. To use the admin preview, open `admin.html`. For best results, use VS Code Live Server or run `python -m http.server 8000` inside this folder and visit `http://localhost:8000`.
+```powershell
+php -S localhost:8000
+```
 
-## Deploy
+Visit `http://localhost:8000/` and `http://localhost:8000/admin.html`.
 
-Push the contents to your GitHub repository and enable GitHub Pages in **Settings → Pages**, deploying from the main branch root. No build tools or package dependencies are required (Google Fonts loads online and falls back to system fonts offline). GitHub Pages serves static files only; it does not provide an authentication or publishing backend for the admin preview.
+## Hostinger setup
+
+1. Upload the repository to `public_html` (or a subdirectory).
+2. In Hostinger, create a MySQL database and database user.
+3. Copy `config/config.example.php` to `config/config.local.php` and enter only Hostinger database values. Never commit `config.local.php`.
+4. Import `database/schema.sql` first, then `database/seed.sql`, using phpMyAdmin.
+5. Create the initial administrator over SSH or Hostinger terminal:
+
+```bash
+php tools/create-admin.php "admin@example.com" "replace-with-a-strong-password" "Ahmed Abdullah"
+```
+
+Use a password of at least 12 characters. `config/config.local.php` is ignored by Git and the server denies direct access.
+PHP 8.1+ is recommended. The server must have the PDO MySQL, session, fileinfo, and openssl extensions. Upload folders must be writable by the PHP process.
+
+GitHub Pages cannot run PHP, MySQL, authentication, uploads, or server-side APIs. This CMS is intended for Hostinger/shared PHP hosting.
+
+## Deployment and rollback
+
+- Deploy feature branches first and test on a staging subdomain or subdirectory.
+- Upload `api/`, `config/`, `database/`, `tools/`, public assets, and HTML/CSS/JS files.
+- Back up the database and `uploads/` directory before deployment.
+- Roll back by restoring the previous files and database dump. Schema changes are additive and the seed statements are repeatable.
+- Set production HTTPS and do not enable PHP display errors.
 
 ## Personalization checklist
 
@@ -33,13 +59,16 @@ Supports reduced-motion settings, keyboard-focus outlines, accessible project li
 - WhatsApp: https://wa.me/923102882233
 - All pages share the tinted glass navigation, three color themes, and reduced-motion support.
 
-## Admin design preview
+## Admin CMS
 
-Open `admin.html` to view the content workspace. Its visual design follows the portfolio's dark violet and cyan theme. The preview currently includes:
+Open `admin.html` and sign in with the database administrator account. The CMS supports:
 
-- Editable fields for Home, About, Experience, Projects, Skills & tools, Education, and Contact.
-- Add, remove, and reorder controls for Experience roles and Projects.
-- Image pickers and local previews for the About profile image and all four existing project images.
-- A demo sign-in screen that accepts any input, plus a Save preview action.
+- Secure PHP sessions and password hashing.
+- Home, About, Projects, Experience, Skills, Education, Certifications, and Contact content.
+- Create, edit, and delete for repeatable collections.
+- Authenticated image and PDF uploads with MIME/type and size validation.
+- Public Name, Email, Subject, and Message enquiry form stored in the database.
+- Contact enquiries with status management.
+- CSRF-protected mutations and protected API routes.
 
-These controls are prototypes, not a connected CMS. Sign-in does not verify credentials, and edits (including selected images and reordered items) stay in the current browser tab only. Nothing is written to the portfolio files or published to the live website. Do not enter real credentials. Before using this as a live editor, connect it to a secure backend that provides authentication, persistent content and image storage, and publishing. Hosting the static site on GitHub Pages alone cannot provide those backend services.
+The public pages retain static fallback content and load database content where the API is available.
