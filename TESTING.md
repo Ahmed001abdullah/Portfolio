@@ -12,6 +12,7 @@
 - Public home page renders and remains readable with static fallback content.
 - Admin login screen renders with the existing visual layout.
 - Public and admin JavaScript files load without the static browser flagging a script-load failure.
+- Live static contact form renders on Hostinger, while form submission and CMS APIs currently return HTTP 500 until `config/config.local.php`, the MySQL database, and schema import are configured.
 - Repository contains no remaining "design preview" or "backend not connected" messaging in public-facing HTML/JavaScript.
 - Repository branch is `feature/database-cms`.
 

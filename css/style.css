@@ -54,7 +54,7 @@ main>section:first-child:not(.hero){padding-top:156px}
 .contact-status{min-height:20px;margin:0;font-size:13px;color:var(--muted)}
 .contact-status.success{color:#b9e48a}
 .contact-status.error{color:#ff9e91}
-.honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.honeypot,[hidden].honeypot{display:none!important;position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
 .contact-buttons{display:flex;flex-wrap:wrap;gap:12px}
 .footer{padding-top:24px;padding-bottom:24px}
 @media(max-width:850px){.hero{min-height:0;padding-top:142px;grid-template-columns:1fr;gap:12px}.hero-visual{height:340px}.orb-scene{width:270px;height:270px}.about-grid{grid-template-columns:300px 1fr;gap:30px}.timeline{gap:16px}.nav-cta{display:none}}
