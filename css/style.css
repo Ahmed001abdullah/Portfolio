@@ -43,9 +43,22 @@ main>section:first-child:not(.hero){padding-top:156px}
 .contact-buttons{margin-top:24px}
 .contact-orb{opacity:.45}
 .whatsapp-link{gap:12px}
+.contact-content{max-width:880px}
+.contact-form{max-width:760px;margin-top:28px;display:grid;gap:16px}
+.contact-form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-field{display:grid;gap:7px}
+.form-field label{font-size:12px;font-weight:700;letter-spacing:.04em}
+.form-field input,.form-field textarea{width:100%;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.08);color:var(--text);padding:12px 14px;font:inherit;resize:vertical}
+.form-field input:focus,.form-field textarea:focus{outline:2px solid var(--a);outline-offset:2px;border-color:transparent}
+.contact-submit{justify-self:start;cursor:pointer}
+.contact-status{min-height:20px;margin:0;font-size:13px;color:var(--muted)}
+.contact-status.success{color:#b9e48a}
+.contact-status.error{color:#ff9e91}
+.honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.contact-buttons{display:flex;flex-wrap:wrap;gap:12px}
 .footer{padding-top:24px;padding-bottom:24px}
 @media(max-width:850px){.hero{min-height:0;padding-top:142px;grid-template-columns:1fr;gap:12px}.hero-visual{height:340px}.orb-scene{width:270px;height:270px}.about-grid{grid-template-columns:300px 1fr;gap:30px}.timeline{gap:16px}.nav-cta{display:none}}
-@media(max-width:600px){.page-section{padding-top:32px;padding-bottom:32px}main>section:first-child:not(.hero){padding-top:122px}.hero{padding-top:126px;padding-bottom:24px}.hero h1{font-size:clamp(56px,13vw,78px)}.hero-visual{height:280px}.orb-scene{width:220px;height:220px}.about-grid,.timeline{grid-template-columns:1fr}.about-photo-wrap{max-width:260px}.about-grid{gap:24px}.section-top>p{margin-top:16px}.timeline-card{padding:22px}.education-list{padding:4px 20px}.contact-panel{padding:28px 24px}.contact-buttons .button{padding:14px 16px;gap:12px}.brand{font-size:16px}}
+@media(max-width:600px){.page-section{padding-top:32px;padding-bottom:32px}main>section:first-child:not(.hero){padding-top:122px}.hero{padding-top:126px;padding-bottom:24px}.hero h1{font-size:clamp(56px,13vw,78px)}.hero-visual{height:280px}.orb-scene{width:220px;height:220px}.about-grid,.timeline{grid-template-columns:1fr}.about-photo-wrap{max-width:260px}.about-grid{gap:24px}.section-top>p{margin-top:16px}.timeline-card{padding:22px}.education-list{padding:4px 20px}.contact-panel{padding:28px 24px}.contact-buttons .button{padding:14px 16px;gap:12px}.contact-form-row{grid-template-columns:1fr}.brand{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.timeline-card,.timeline-card:hover{transform:none!important}}
 /* Connected career progression: earliest role first, current role last. */
 .timeline{display:block;list-style:none;padding:0;margin:0 auto;max-width:1020px;position:relative}

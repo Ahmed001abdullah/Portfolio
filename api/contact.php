@@ -9,6 +9,7 @@ if ($method === 'POST') {
     $email = trim((string)($body['email'] ?? ''));
     $subject = trim((string)($body['subject'] ?? ''));
     $message = trim((string)($body['message'] ?? ''));
+    if (!empty($body['website'])) respond(400, ['error' => 'Unable to submit the message']);
     if (strlen($name) < 2 || strlen($name) > 190 || !filter_var($email, FILTER_VALIDATE_EMAIL) ||
         strlen($subject) > 190 || strlen($message) < 10 || strlen($message) > 5000) {
         respond(400, ['error' => 'Please provide valid contact details and a message']);

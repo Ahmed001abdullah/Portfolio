@@ -67,6 +67,7 @@ Open `admin.html` and sign in with the database administrator account. The CMS s
 - Home, About, Projects, Experience, Skills, Education, Certifications, and Contact content.
 - Create, edit, and delete for repeatable collections.
 - Authenticated image and PDF uploads with MIME/type and size validation.
+- Public Name, Email, Subject, and Message enquiry form stored in the database.
 - Contact enquiries with status management.
 - CSRF-protected mutations and protected API routes.
 

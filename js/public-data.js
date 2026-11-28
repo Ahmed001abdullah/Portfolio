@@ -84,4 +84,47 @@
     renderSkills(skills.items || []);
     renderEducation(education.items || []);
   }).catch(() => {});
+
+  const contactForm = document.querySelector('#contactForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (contactForm.elements.website?.value) return;
+      const status = document.querySelector('#contactStatus');
+      const submit = contactForm.querySelector('[type="submit"]');
+      submit.disabled = true;
+      status.className = 'contact-status';
+      status.textContent = 'Sending...';
+      try {
+        const session = await fetch('api/auth.php?action=me', {
+          credentials: 'same-origin',
+          headers: { Accept: 'application/json' },
+        });
+        if (!session.ok) throw new Error('The contact service is unavailable');
+        const sessionData = await session.json();
+        const body = Object.fromEntries(new FormData(contactForm).entries());
+        delete body.website;
+        const response = await fetch('api/contact.php', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            Accept: 'application/json',
+            'Content-Type': 'application/json',
+            'X-CSRF-Token': sessionData.csrf_token,
+          },
+          body: JSON.stringify(body),
+        });
+        const result = await response.json().catch(() => ({ error: 'The contact service is unavailable' }));
+        if (!response.ok) throw new Error(result.error || 'Could not send your message');
+        contactForm.reset();
+        status.className = 'contact-status success';
+        status.textContent = 'Thank you! Your message has been sent.';
+      } catch (error) {
+        status.className = 'contact-status error';
+        status.textContent = error.message || 'Could not send your message.';
+      } finally {
+        submit.disabled = false;
+      }
+    });
+  }
 })();
